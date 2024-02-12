@@ -1,1 +1,24 @@
-Welcome to the Systems wiki!
+# Welcome to the Systems WG Wiki
+
+
+## Meetings
+
+Upcoming meetings are posted to the [HWO-GOMAP Public Calendar](https://calendar.google.com/calendar/u/0?cid=Y19jZTRjNzA4ZmFkNjYyYWJhMGM4ZWVmODRjZTI2MDZlNDRkNGY0NmE4MzczYWUzMTczOWZjMjhkZTNjZTljMWIxQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20). 
+
+Meeting materials and notes are posted on the meetings pages linked on the sidebar.
+
+
+## Team
+
+Co-Chairs:
+* Mike Menzel, NASA HQ
+* Stuart Shaklan, JPL
+
+Steering Committee:
+* TBD
+
+## Sub-Groups
+* Starlight Suppression Error Budget
+* High-Contrast Post-Processing & ConOps
+* Starshade Compatibility
+* Computational Architecture
